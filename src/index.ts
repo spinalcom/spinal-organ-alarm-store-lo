@@ -24,7 +24,6 @@
 
 import { SpinalGraphService, SpinalNode} from "spinal-env-viewer-graph-service";
 import { spinalCore} from "spinal-core-connectorjs";
-import cron = require('node-cron');
 import * as config from "../config";
 import { Utils } from "./utils"
 import * as constants from "./constants"

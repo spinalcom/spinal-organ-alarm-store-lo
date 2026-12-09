@@ -1,24 +1,20 @@
 {
-    "compilerOptions": {
-      "baseUrl": "./src",
-      "paths": {
-        "*": [
-          "types/*"
-        ]
-      },
-      "skipLibCheck": true,
-      "target": "es2018",
-      "module": "commonjs",
-      "outDir": "dist",
-      "sourceMap": true,
-      "declaration": true,
-      
-    },
-    "include": [
-      "./src/**/*.ts",
-    ],
-    "exclude": [
-      "node_modules"
-    ]
-  }
-  
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "target": "es2022",
+    "module": "node20",
+    "moduleResolution": "nodenext",
+    "rootDir": "./src",
+    "outDir": "dist",
+    "types": ["node"],
+    "strict": false,
+    "sourceMap": true,
+    "declaration": true
+  },
+  "include": [
+    "./src/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
